@@ -1,0 +1,6 @@
+database_info.settings_form:
+  title: Database Information
+  description: Get Information about your database as tables, size and indexes.
+  parent: system.admin_config_system
+  route_name: database_info.content
+  weight: 10

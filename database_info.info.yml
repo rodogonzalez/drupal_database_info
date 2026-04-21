@@ -1,0 +1,5 @@
+name: 'Database Info Drush Command'
+type: module
+description: 'Display information about your Database Model.'
+core_version_requirement: ^10 || ^11
+package: Custom

@@ -1,0 +1,14 @@
+database_info.content:
+  path: '/admin/database/info'
+  defaults:
+    _controller: '\Drupal\database_info\Controller\IndexController::generate_report'
+    _title: 'Database Information'
+  requirements:
+    _permission: 'access content'
+database_info.table.content:
+  path: '/admin/database/info/{tablename}'
+  defaults:
+    _controller: '\Drupal\database_info\Controller\IndexController::generate_table_report'
+    _title: 'Database Table Information'
+  requirements:
+    _permission: 'access content'

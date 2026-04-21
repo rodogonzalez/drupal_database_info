@@ -1,0 +1,6 @@
+services:
+  db_info.commands:
+    class: \Drupal\database_info\Commands\DatabaseCommands
+    arguments: ['@database']
+    tags:
+      - { name: drush.command }
